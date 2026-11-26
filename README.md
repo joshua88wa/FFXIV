@@ -1,4 +1,6 @@
-﻿# FFXIV
+﻿[![AI-DECLARATION: copilot](https://img.shields.io/badge/%E4%B7%BC%20AI--DECLARATION-copilot-fee2e2?labelColor=fee2e2)](https://ai-declaration.md)
+
+# FFXIV
 
 An index of my FINAL FANTASY XIV projects. No code lives here and issues are turned
 off. Each project has its own repository and its own issue tracker.
